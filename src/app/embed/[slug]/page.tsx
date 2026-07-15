@@ -1,0 +1,11 @@
+import { OrganizationWidget } from "../../../components/organization-widget";
+
+export default function EmbedPage({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}) {
+  return (
+    <OrganizationWidget slug={(params as unknown as { slug: string }).slug} />
+  );
+}
